@@ -4,7 +4,7 @@ Emacs 3D goal theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-goal-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
